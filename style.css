@@ -7,7 +7,7 @@
     scroll-behavior: smooth;
 }
 .container{
-    width: 1000px;
+    max-width: 1000px;
     margin: auto;
     padding: 100px 10px;
 }
@@ -266,4 +266,98 @@ box-shadow: 0 0 8px red;
 .end h2{
     margin-bottom: 50px;
 
+}
+
+
+
+
+@media(max-width:1400px){
+    .circle3{
+        display: none;
+    }
+    .circle-dashed-border{
+        display: none;
+    }
+
+}
+
+@media(max-width:1170px){
+    .menü{
+        height: fit-content;
+        line-height: 30px;
+    }
+    .job-img{
+        filter: none;
+    }
+    .gc1{
+    transform: translateX(0px);
+}
+.gc2{
+    transform: translateX(0px);
+}
+}
+@media(max-width:900px){
+    .circle2{
+        display: none;
+    }
+    .triangle{
+        display: none;
+    }
+    .octagon{
+        bottom: 3%;
+        width: 13%;
+        left: 80%;
+    }
+    .good-background1{
+        display: none;
+    }
+    .good-background2{
+        display: none;
+    }
+    .servic-card img{
+        width: 70%;
+    }
+}
+
+@media(max-width:700px){
+    .circle1{
+        display: none;
+    }
+    .do-left{
+width: 90%;
+display:block;
+vertical-align: top;
+margin: auto;
+
+}
+.do-right{
+width: 90%;
+display:block;
+margin: auto;
+margin-top: 50px;
+}
+.servic-card{
+    display: block;
+    margin: 30px auto;
+    width: 70%;
+}
+.good-card{
+    width: 100%;
+}
+.job-img{
+    display: block;
+    margin: 20px auto ;
+    width: 90%;
+}
+}
+
+
+
+@media(max-width:400px){
+    .circle-bordered{
+        display: none;
+    }
+    .octagon{
+        display: none;
+    }
 }
